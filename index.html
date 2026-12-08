@@ -1031,7 +1031,7 @@ const T = {
     vff02Title: '販売チャネルシェア',
     vff02Note: 'オンラインストア／直営実店舗（K Village・Paradise Park）／Central百貨店内（Coollabo・VFF Cart LP含む）／イベント／Siam Discovery／委託販売の7区分',
     channelShareTitle: 'チャネル別 シェア', channelBreakdownTitle: 'チャネル別 内訳',
-    thChannel: 'チャネル', thPairs: '足数', thAmountPlain2: '売上金額', thMetric: '項目',
+    thChannel: 'チャネル', thPairs: '足数', thAmountPlain2: '売上金額', thMetric: '項目', thPeriod: '年月',
     vff03Title: '性別セグメント分布（推定）', vff03Note: 'サイズ表記のW/Mから推定した参考値',
     vff04Title: 'モデル別販売ランキング', vff04Note: '上位10シリーズの足数と全シリーズに占める比率。サイズ・カラー・派生モデルはシリーズごとに合算します。',
     vff05Title: '売れたカラー', vff05Note: '上位10色の足数と全カラーに占める比率。実績詳細では全カラーを確認できます。',
@@ -1095,7 +1095,7 @@ const T = {
     noPaymentData: 'このカテゴリには決済方法データがありません。',
     noOrderData: '伝票データなし', avgTicketPrefix: '客単価',
     brandSummary: (n,q,net) => `${n} モデル ・ ${fmt(q)} 点 ・ ${fmt(net)} THB`,
-    periodLabels: {'2026-01':'1月','2026-02':'2月','2026-03':'3月','2026-04':'4月','2026-05':'5月','2026-06':'6月','2026-07':'7月','2026-08':'8月','2026-09':'9月','2026-10':'10月','2026-11':'11月','Q1':'Q1','Q2':'Q2','Q3':'Q3','H1':'半期(H1)','YTD':'26年暫定'},
+    periodLabels: {'2026-01':'1月','2026-02':'2月','2026-03':'3月','2026-04':'4月','2026-05':'5月','2026-06':'6月','2026-07':'7月','2026-08':'8月','2026-09':'9月','2026-10':'10月','2026-11':'11月','Q1':'Q1','Q2':'Q2','Q3':'Q3','Q4':'Q4','H1':'半期(H1)','YTD':'26年暫定'},
     periodRangeText: {'H1':'2026年1〜6月','Q1':'2026年1〜3月','Q2':'2026年4〜6月','Q3':'2026年7〜9月'},
     tabPeriodLabel: 'このタブの集計期間',
     metricAmount: '金額', metricQty: '点数', metricPairs: '足数',
@@ -1131,7 +1131,7 @@ const T = {
     vff02Title: 'Sales Channel Share',
     vff02Note: 'Online Store / Directly-operated Stores (K Village, Paradise Park) / Central Dept. Store (incl. Coollabo, VFF Cart LP) / Events / Siam Discovery / Consignment — 7 channels',
     channelShareTitle: 'Channel Share', channelBreakdownTitle: 'Channel Breakdown',
-    thChannel: 'Channel', thPairs: 'Pairs', thAmountPlain2: 'Sales Amount', thMetric: 'Metric',
+    thChannel: 'Channel', thPairs: 'Pairs', thAmountPlain2: 'Sales Amount', thMetric: 'Metric', thPeriod: 'Period',
     vff03Title: 'Gender Segment Split (Estimated)', vff03Note: 'Estimated from the W/M size code',
     vff04Title: 'Model Sales Ranking', vff04Note: 'Top 10 series by pairs sold and their shares of all series. Sizes, colors and variants are grouped by series.',
     vff05Title: 'Colors Sold', vff05Note: 'Top 10 colors by pairs sold and their shares of all colors. See all colors in the detail table.',
@@ -1194,7 +1194,7 @@ const T = {
     noPaymentData: 'No payment method data for this category.',
     noOrderData: 'No order data', avgTicketPrefix: 'Avg. ticket',
     brandSummary: (n,q,net) => `${n} models · ${fmt(q)} units · ${fmt(net)} THB`,
-    periodLabels: {'2026-01':'Jan','2026-02':'Feb','2026-03':'Mar','2026-04':'Apr','2026-05':'May','2026-06':'Jun','2026-07':'Jul','2026-08':'Aug','2026-09':'Sep','2026-10':'Oct','2026-11':'Nov','Q1':'Q1','Q2':'Q2','Q3':'Q3','H1':'H1 (Full)','YTD':'2026 YTD'},
+    periodLabels: {'2026-01':'Jan','2026-02':'Feb','2026-03':'Mar','2026-04':'Apr','2026-05':'May','2026-06':'Jun','2026-07':'Jul','2026-08':'Aug','2026-09':'Sep','2026-10':'Oct','2026-11':'Nov','Q1':'Q1','Q2':'Q2','Q3':'Q3','Q4':'Q4','H1':'H1 (Full)','YTD':'2026 YTD'},
     periodRangeText: {'H1':'Jan – Jun 2026','Q1':'Jan – Mar 2026','Q2':'Apr – Jun 2026','Q3':'Jul – Sep 2026'},
     tabPeriodLabel: 'Period for this tab',
     metricAmount: 'Amount', metricQty: 'Units', metricPairs: 'Pairs',
@@ -1230,7 +1230,7 @@ const T = {
     vff02Title: 'สัดส่วนช่องทางการขาย',
     vff02Note: 'ร้านออนไลน์ / ร้านที่บริหารเอง (K Village, Paradise Park) / ห้างเซ็นทรัล (รวม Coollabo, VFF Cart LP) / อีเวนต์ / Siam Discovery / ฝากขาย — 7 ช่องทาง',
     channelShareTitle: 'สัดส่วนช่องทาง', channelBreakdownTitle: 'รายละเอียดช่องทาง',
-    thChannel: 'ช่องทาง', thPairs: 'คู่', thAmountPlain2: 'ยอดขาย', thMetric: 'ตัวชี้วัด',
+    thChannel: 'ช่องทาง', thPairs: 'คู่', thAmountPlain2: 'ยอดขาย', thMetric: 'ตัวชี้วัด', thPeriod: 'เดือน',
     vff03Title: 'สัดส่วนเพศ (ประมาณการ)', vff03Note: 'ประมาณการจากรหัสไซส์ W/M',
     vff04Title: 'อันดับยอดขายตามรุ่น', vff04Note: 'จำนวนคู่และสัดส่วนของ 10 รุ่นแรกเทียบกับทุกรุ่น โดยรวมไซส์ สี และรุ่นย่อย',
     vff05Title: 'สีที่ขายได้', vff05Note: 'จำนวนคู่และสัดส่วนของ 10 สีแรกเทียบกับทุกสี ดูสีทั้งหมดได้ในตารางรายละเอียด',
@@ -1293,7 +1293,7 @@ const T = {
     noPaymentData: 'ไม่มีข้อมูลวิธีชำระเงินสำหรับหมวดนี้',
     noOrderData: 'ไม่มีข้อมูลบิล', avgTicketPrefix: 'ยอดเฉลี่ยต่อบิล',
     brandSummary: (n,q,net) => `${n} รุ่น · ${fmt(q)} ชิ้น · ${fmt(net)} บาท`,
-    periodLabels: {'2026-01':'ม.ค.','2026-02':'ก.พ.','2026-03':'มี.ค.','2026-04':'เม.ย.','2026-05':'พ.ค.','2026-06':'มิ.ย.','2026-07':'ก.ค.','2026-08':'ส.ค.','2026-09':'ก.ย.','2026-10':'ต.ค.','2026-11':'พ.ย.','Q1':'Q1','Q2':'Q2','Q3':'Q3','H1':'ครึ่งปีแรก (เต็ม)','YTD':'ปี 2026 (ชั่วคราว)'},
+    periodLabels: {'2026-01':'ม.ค.','2026-02':'ก.พ.','2026-03':'มี.ค.','2026-04':'เม.ย.','2026-05':'พ.ค.','2026-06':'มิ.ย.','2026-07':'ก.ค.','2026-08':'ส.ค.','2026-09':'ก.ย.','2026-10':'ต.ค.','2026-11':'พ.ย.','Q1':'Q1','Q2':'Q2','Q3':'Q3','Q4':'Q4','H1':'ครึ่งปีแรก (เต็ม)','YTD':'ปี 2026 (ชั่วคราว)'},
     periodRangeText: {'H1':'ม.ค. – มิ.ย. 2026','Q1':'ม.ค. – มี.ค. 2026','Q2':'เม.ย. – มิ.ย. 2026','Q3':'ก.ค. – ก.ย. 2026'},
     tabPeriodLabel: 'ช่วงเวลาสำหรับแท็บนี้',
     metricAmount: 'ยอดขาย', metricQty: 'จำนวน', metricPairs: 'คู่',
@@ -1393,6 +1393,7 @@ document.querySelectorAll('nav.tabs button').forEach(btn => {
 const PERIOD_DEFS = MONTHS.map(m => ({key: m, months: [m]})).concat([
   {key:'Q1', months:['2026-01','2026-02','2026-03']}, {key:'Q2', months:['2026-04','2026-05','2026-06']},
   {key:'Q3', months:['2026-07','2026-08','2026-09'].filter(m => MONTHS.includes(m))},
+  {key:'Q4', months:['2026-10','2026-11','2026-12'].filter(m => MONTHS.includes(m))},
   {key:'H1', months:['2026-01','2026-02','2026-03','2026-04','2026-05','2026-06']},
   {key:'YTD', months: MONTHS},
 ].filter(p => p.months.length > 0));
@@ -2092,31 +2093,29 @@ function renderComboChart(){
 function buildComboDetailTable(){
   const groupMonthly = groupMonthlyTotals();
   const metricKey = stackMetric;
-  const prevMonths = prevMonthsFor('H1'), twoAgoMonths = twoYearsAgoMonthsFor('H1');
-  const q1Months = monthsFor('Q1'), q2Months = monthsFor('Q2'), h1Months = monthsFor('H1');
-  const prevGroupSums = groupSumsForMonths(metricKey, prevMonths, 'storesCombo');
-  const twoAgoGroupSums = groupSumsForMonths(metricKey, twoAgoMonths, 'storesCombo');
+  const q1Months = monthsFor('Q1'), q2Months = monthsFor('Q2'), q3Months = monthsFor('Q3'), q4Months = monthsFor('Q4'), h1Months = monthsFor('H1');
 
   const storesByGroup = {};
   DETAIL_GROUP_ORDER.forEach(g => { storesByGroup[g] = []; });
   DATA.stores.forEach(s => { if (storesByGroup[s.group]) storesByGroup[s.group].push(s); });
   DETAIL_GROUP_ORDER.forEach(g => { storesByGroup[g] = sortStoresForDetail(g, storesByGroup[g]); });
-  const allMo = MONTHS.concat(prevMonths, twoAgoMonths);
   const onlineChannels = Object.entries(DATA.online_channel_monthly || {})
-    .filter(([, monthly]) => sumMonthly(monthly, allMo)[metricKey] > 0)
+    .filter(([, monthly]) => sumMonthly(monthly, MONTHS)[metricKey] > 0)
     .sort((a,b) => sumMonthly(b[1], MONTHS)[metricKey] - sumMonthly(a[1], MONTHS)[metricKey])
     .map(([ch, monthly]) => ({name: ch, monthly}));
 
-  let colTotals = MONTHS.map(() => 0), grand = 0, prevGrand = 0, twoAgoGrand = 0;
-  let q1Grand = 0, q2Grand = 0, h1Grand = 0;
+  // Each entry is one column of the transposed table (period rows x channel
+  // columns, matching the reference layout) -- both a channel-group's own
+  // total (dot + bold) and its individual stores/sub-channels (dim, no dot)
+  // are kept as separate columns, same set this table always showed as rows.
   const entries = [];
   DETAIL_GROUP_ORDER.forEach(g => {
-    const monthVals = MONTHS.map((m,i) => { const v = groupMonthly[g][m][metricKey]; colTotals[i] += v; return v; });
+    const monthVals = MONTHS.map(m => groupMonthly[g][m][metricKey]);
     const total = monthVals.reduce((a,b) => a+b, 0);
-    const prevV = prevGroupSums[g] || 0, twoAgoV = twoAgoGroupSums[g] || 0;
-    const q1V = sumMonthly(groupMonthly[g], q1Months)[metricKey], q2V = sumMonthly(groupMonthly[g], q2Months)[metricKey], h1V = sumMonthly(groupMonthly[g], h1Months)[metricKey];
-    grand += total; prevGrand += prevV; twoAgoGrand += twoAgoV; q1Grand += q1V; q2Grand += q2V; h1Grand += h1V;
-    entries.push({isGroup:true, label: trLabel(DATA.group_label[g]), dot: GROUP_HEX[g], monthVals, total, prev: prevV, twoAgo: twoAgoV, q1: q1V, q2: q2V, h1: h1V});
+    const q1 = sumMonthly(groupMonthly[g], q1Months)[metricKey], q2 = sumMonthly(groupMonthly[g], q2Months)[metricKey];
+    const q3 = sumMonthly(groupMonthly[g], q3Months)[metricKey], q4 = sumMonthly(groupMonthly[g], q4Months)[metricKey];
+    const h1 = sumMonthly(groupMonthly[g], h1Months)[metricKey];
+    entries.push({isGroup:true, label: trLabel(DATA.group_label[g]), dot: GROUP_HEX[g], monthVals, total, q1, q2, q3, q4, h1});
 
     const subs = g === 'online' ? onlineChannels
       : g === 'event' ? Object.entries(DATA.event_channel_monthly || {}).map(([ch, monthly]) => ({name: `(${ch})`, monthly}))
@@ -2127,58 +2126,40 @@ function buildComboDetailTable(){
         label: sub.name,
         monthVals: MONTHS.map(m => (sub.monthly[m] || {amount:0,qty:0})[metricKey]),
         total: sumMonthly(sub.monthly, MONTHS)[metricKey],
-        prev: sumMonthly(sub.monthly, prevMonths)[metricKey],
-        twoAgo: sumMonthly(sub.monthly, twoAgoMonths)[metricKey],
         q1: sumMonthly(sub.monthly, q1Months)[metricKey],
         q2: sumMonthly(sub.monthly, q2Months)[metricKey],
+        q3: sumMonthly(sub.monthly, q3Months)[metricKey],
+        q4: sumMonthly(sub.monthly, q4Months)[metricKey],
         h1: sumMonthly(sub.monthly, h1Months)[metricKey],
-        groupTotal: total,  // this group's own H1 total, so a sub-row's 構成比 reads as "share of its own channel group" (e.g. one Central store's share of Central全体), not share of the entire dashboard
       });
     });
   });
 
-  const rows = entries.map((e,ei) => {
-    const cells = e.monthVals.map(v => `<td class="num">${fmt(v)}</td>`).join('');
-    const pct = e.isGroup ? (grand ? fmtPct(e.total/grand) : '—') : (e.groupTotal ? fmtPct(e.total/e.groupTotal) : '—');
-    const labelCell = e.isGroup
-      ? `<td><span class="grp-dot" style="background:${e.dot};margin-right:6px"></span>${esc(e.label)}</td>`
-      : `<td style="padding-left:26px;color:var(--ink-dim)">${esc(e.label)}</td>`;
-    const totalW = e.isGroup ? ';font-weight:700' : '';
-    const priorCols = SHOW_PRIOR_YEAR
-      ? `<td class="num" style="border-left:2px solid var(--line)">${fmt(e.prev)}</td><td class="num">${fmt(e.twoAgo)}</td>`
-      : '';
-    return `<tr>${labelCell}${cells}<td class="num" style="border-left:2px solid var(--line)${totalW}">${fmt(e.total)}</td>`
-      + `<td class="num" style="border-left:2px solid var(--line)">${fmt(e.q1)}</td><td class="num">${fmt(e.q2)}</td>`
-      + `<td class="num combo-h1-cell" data-ei="${ei}" style="border-left:2px solid var(--line);cursor:default">${fmt(e.h1)}</td>`
-      + priorCols + `<td class="num" style="border-left:2px solid var(--line)">${pct}</td></tr>`;
+  // period rows: every month, then Q1-Q4, H1, and finally the YTD total
+  const periodRows = MONTHS.map((m,i) => ({key: m, label: monthLabel(m), get: e => e.monthVals[i]}))
+    .concat([
+      {key:'Q1', label:'Q1', get: e => e.q1}, {key:'Q2', label:'Q2', get: e => e.q2},
+      {key:'Q3', label:'Q3', get: e => e.q3}, {key:'Q4', label:'Q4', get: e => e.q4},
+      {key:'H1', label: t('periodLabels').H1, get: e => e.h1},
+      {key:'YTD', label: t('periodLabels').YTD, get: e => e.total, isTotal: true},
+    ]);
+
+  const cellHtml = (v, elabel, plabel) => `<td class="num combo-cell" data-v="${v}" data-elabel="${esc(elabel)}" data-plabel="${esc(plabel)}">${v ? fmt(v) : '—'}</td>`;
+  const rows = periodRows.map(p => {
+    const cells = entries.map(e => cellHtml(p.get(e), e.label, p.label)).join('');
+    const rowStyle = p.isTotal ? ' style="font-weight:700;border-top:2px solid var(--line)"'
+      : (p.key==='Q1'||p.key==='H1') ? ' style="border-top:1px solid var(--line)"' : '';
+    return `<tr${rowStyle}><td${p.isTotal?' style="font-weight:700"':''}>${esc(p.label)}</td>${cells}</tr>`;
   }).join('');
-  const yr2025 = yearH1Label(2025);
-  const yr2024 = yearH1Label(2024);
-  const priorHead = SHOW_PRIOR_YEAR
-    ? `<th style="text-align:right;border-left:2px solid var(--line)">${esc(yr2025)}</th><th style="text-align:right">${esc(yr2024)}</th>`
-    : '';
-  const head = `<th>${esc(t('thChannel'))}</th>` + MONTHS.map(m => `<th style="text-align:right">${esc(monthLabel(m))}</th>`).join('')
-    + `<th style="text-align:right;border-left:2px solid var(--line)">${esc(t('thTotal'))}</th>`
-    + `<th style="text-align:right;border-left:2px solid var(--line)">Q1</th><th style="text-align:right">Q2</th>`
-    + `<th style="text-align:right;border-left:2px solid var(--line)">${esc(t('periodLabels').H1)}</th>`
-    + priorHead
-    + `<th style="text-align:right;border-left:2px solid var(--line)">${esc(t('thShare'))}</th>`;
-  const priorFooter = SHOW_PRIOR_YEAR
-    ? `<td class="num" style="font-weight:700;border-left:2px solid var(--line)">${fmt(prevGrand)}</td><td class="num" style="font-weight:700">${fmt(twoAgoGrand)}</td>`
-    : '';
-  const footer = `<tr><td style="font-weight:700">${esc(t('thTotal'))}</td>` + colTotals.map(v => `<td class="num" style="font-weight:700">${fmt(v)}</td>`).join('')
-    + `<td class="num" style="font-weight:700;border-left:2px solid var(--line)">${fmt(grand)}</td>`
-    + `<td class="num" style="font-weight:700;border-left:2px solid var(--line)">${fmt(q1Grand)}</td><td class="num" style="font-weight:700">${fmt(q2Grand)}</td>`
-    + `<td class="num" style="font-weight:700;border-left:2px solid var(--line)">${fmt(h1Grand)}</td>`
-    + priorFooter
-    + `<td class="num" style="font-weight:700;border-left:2px solid var(--line)">${fmtPct(1)}</td></tr>`;
-  return {html: `<table><thead><tr>${head}</tr></thead><tbody>${rows}${footer}</tbody></table>`, entries};
+  const head = `<th>${esc(t('thPeriod'))}</th>` + entries.map(e => e.isGroup
+    ? `<th style="text-align:right"><span class="grp-dot" style="background:${e.dot};margin-right:5px"></span>${esc(e.label)}</th>`
+    : `<th style="text-align:right;color:var(--ink-dim);font-weight:400">${esc(e.label)}</th>`).join('');
+  return {html: `<table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>`, entries};
 }
-const comboDetailHandle = makeDetailToggle('comboDetailBtn', 'comboDetailWrap', buildComboDetailTable, (wrap, entries) => {
-  wrap.querySelectorAll('.combo-h1-cell').forEach(el => {
-    const e = entries[+el.dataset.ei];
-    const yoyLine = SHOW_PRIOR_YEAR ? `<br>${t('yoyCap')}: ${yoyPlainText(e.h1, e.prev)}` : '';
-    el.addEventListener('mousemove', ev => showTip(ev, `<b>${esc(e.label)}</b> ・ ${esc(t('periodLabels').H1)}<br>${fmt(e.h1)} ${metricUnitLabel(stackMetric)}${yoyLine}`));
+const comboDetailHandle = makeDetailToggle('comboDetailBtn', 'comboDetailWrap', buildComboDetailTable, (wrap) => {
+  wrap.querySelectorAll('.combo-cell').forEach(el => {
+    const v = +el.dataset.v;
+    el.addEventListener('mousemove', ev => showTip(ev, `<b>${esc(el.dataset.elabel)}</b> ・ ${esc(el.dataset.plabel)}<br>${fmt(v)} ${metricUnitLabel(stackMetric)}`));
     el.addEventListener('mouseleave', hideTip);
   });
 });
