@@ -148,6 +148,10 @@ tr:last-child td{border-bottom:none;}
   box-shadow:inset -1px 0 var(--line);
 }
 .detail-scroll > table > thead{--pinned-cell-z:3;}
+/* comboDetailWrap's grand-total column sits right after the pinned period-label
+   column and stays pinned alongside it; its left offset is set from JS once the
+   period column's actual rendered width is known (it varies per language). */
+#comboDetailWrap .combo-total-col{position:sticky;z-index:var(--pinned-cell-z,1);background-color:var(--panel);box-shadow:inset -1px 0 var(--line);}
 /* Wide multi-column detail tables (many month/period columns) must not be squeezed
    to the card width -- that forces the pinned label column above to wrap onto 2+
    lines for some rows but not others, producing ragged row heights. Let the table
@@ -2115,7 +2119,11 @@ function buildComboDetailTable(){
     const q1 = sumMonthly(groupMonthly[g], q1Months)[metricKey], q2 = sumMonthly(groupMonthly[g], q2Months)[metricKey];
     const q3 = sumMonthly(groupMonthly[g], q3Months)[metricKey], q4 = sumMonthly(groupMonthly[g], q4Months)[metricKey];
     const h1 = sumMonthly(groupMonthly[g], h1Months)[metricKey];
-    entries.push({isGroup:true, label: trLabel(DATA.group_label[g]), dot: GROUP_HEX[g], monthVals, total, q1, q2, q3, q4, h1});
+    // directly_operated currently holds only Paradise Park -- show the
+    // actual store name here instead of the generic group label, since this
+    // table already breaks every other multi-store group into named columns
+    const label = g === 'directly_operated' ? 'Paradise Park' : trLabel(DATA.group_label[g]);
+    entries.push({isGroup:true, label, dot: GROUP_HEX[g], monthVals, total, q1, q2, q3, q4, h1});
 
     const subs = g === 'online' ? onlineChannels
       : g === 'event' ? Object.entries(DATA.event_channel_monthly || {}).map(([ch, monthly]) => ({name: `(${ch})`, monthly}))
@@ -2144,14 +2152,21 @@ function buildComboDetailTable(){
       {key:'YTD', label: t('periodLabels').YTD, get: e => e.total, isTotal: true},
     ]);
 
+  // grand total per period = sum of group-level entries only (their own
+  // sub-rows are already folded into each group's total, so including subs
+  // here too would double-count them)
+  const groupEntries = entries.filter(e => e.isGroup);
   const cellHtml = (v, elabel, plabel) => `<td class="num combo-cell" data-v="${v}" data-elabel="${esc(elabel)}" data-plabel="${esc(plabel)}">${v ? fmt(v) : '—'}</td>`;
   const rows = periodRows.map(p => {
+    const grandTotal = groupEntries.reduce((a,e) => a + p.get(e), 0);
+    const totalCell = cellHtml(grandTotal, t('thTotal'), p.label)
+      .replace('class="num combo-cell"', 'class="num combo-cell combo-total-col" style="font-weight:700"');
     const cells = entries.map(e => cellHtml(p.get(e), e.label, p.label)).join('');
     const rowStyle = p.isTotal ? ' style="font-weight:700;border-top:2px solid var(--line)"'
       : (p.key==='Q1'||p.key==='H1') ? ' style="border-top:1px solid var(--line)"' : '';
-    return `<tr${rowStyle}><td${p.isTotal?' style="font-weight:700"':''}>${esc(p.label)}</td>${cells}</tr>`;
+    return `<tr${rowStyle}><td${p.isTotal?' style="font-weight:700"':''}>${esc(p.label)}</td>${totalCell}${cells}</tr>`;
   }).join('');
-  const head = `<th>${esc(t('thPeriod'))}</th>` + entries.map(e => e.isGroup
+  const head = `<th>${esc(t('thPeriod'))}</th><th class="combo-total-col" style="text-align:right">${esc(t('thTotal'))}</th>` + entries.map(e => e.isGroup
     ? `<th style="text-align:right"><span class="grp-dot" style="background:${e.dot};margin-right:5px"></span>${esc(e.label)}</th>`
     : `<th style="text-align:right;color:var(--ink-dim);font-weight:400">${esc(e.label)}</th>`).join('');
   return {html: `<table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>`, entries};
@@ -2162,6 +2177,14 @@ const comboDetailHandle = makeDetailToggle('comboDetailBtn', 'comboDetailWrap', 
     el.addEventListener('mousemove', ev => showTip(ev, `<b>${esc(el.dataset.elabel)}</b> ・ ${esc(el.dataset.plabel)}<br>${fmt(v)} ${metricUnitLabel(stackMetric)}`));
     el.addEventListener('mouseleave', hideTip);
   });
+  // pin the grand-total column right after the period-label column; its left
+  // offset depends on the label column's rendered width, which varies by
+  // language, so it's measured here rather than hardcoded in CSS
+  const firstCell = wrap.querySelector('table > tbody > tr > td:first-child');
+  if (firstCell){
+    const left = firstCell.getBoundingClientRect().width + 'px';
+    wrap.querySelectorAll('.combo-total-col').forEach(el => { el.style.left = left; });
+  }
 });
 
 // ============================================================== 03: チャネル別 ブランド構成 (donut + channel dropdown)
