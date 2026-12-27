@@ -91,9 +91,9 @@
   },
   {
    "month": "2026-12",
-   "amount": 120106.91588785047,
-   "qty": 47.0,
-   "orders": 46
+   "amount": 1058533.8858878505,
+   "qty": 287.0,
+   "orders": 237
   }
  ],
  "monthly_overall_prev": [
@@ -235,10 +235,10 @@
   }
  ],
  "kpi": {
-  "total_amount": 36478287.8342056,
-  "total_qty": 16112.0,
-  "total_orders": 4956,
-  "avg_ticket": 7399.745431429276,
+  "total_amount": 37416714.8042056,
+  "total_qty": 16352.0,
+  "total_orders": 5147,
+  "avg_ticket": 7269.616243288439,
   "period": "2026-01-01 ~ 2026-11-30",
   "last_year": {
    "total_amount": 12211780.53,
@@ -250,9 +250,9 @@
  },
  "stores": [
   {
-   "amount": 21121857.669999998,
-   "qty": 8480.0,
-   "orders": 5815,
+   "amount": 21733114.869999997,
+   "qty": 8631.0,
+   "orders": 5942,
    "store": "Online",
    "group": "online",
    "avg_ticket": 3614.7,
@@ -383,9 +383,9 @@
      "orders": 148
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 611257.2,
+     "qty": 151.0,
+     "orders": 127
     }
    },
    "brand_monthly": {
@@ -516,9 +516,9 @@
       "orders": 127
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 600400.184845679,
+      "qty": 134.0,
+      "orders": 115
      }
     },
     "Oleno": {
@@ -648,9 +648,9 @@
       "orders": 16
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 6624.31,
+      "qty": 8.0,
+      "orders": 5
      }
     },
     "BFJ": {
@@ -780,9 +780,9 @@
       "orders": 11
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 4232.705154320987,
+      "qty": 9.0,
+      "orders": 8
      }
     },
     "TabiRela": {
@@ -4710,9 +4710,9 @@
    }
   },
   {
-   "amount": 1753595.0600000003,
-   "qty": 441.0,
-   "orders": 299,
+   "amount": 2080764.8300000003,
+   "qty": 530.0,
+   "orders": 363,
    "store": "Paradise Park",
    "group": "directly_operated",
    "avg_ticket": 6122.78,
@@ -4843,9 +4843,9 @@
      "orders": 34
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 327169.76999999996,
+     "qty": 89.0,
+     "orders": 64
     }
    },
    "brand_monthly": {
@@ -4976,9 +4976,9 @@
       "orders": 27
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 279553.29165244487,
+      "qty": 65.0,
+      "orders": 55
      }
     },
     "Others": {
@@ -5240,9 +5240,9 @@
       "orders": 7
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 7087.022074435058,
+      "qty": 9.0,
+      "orders": 5
      }
     },
     "BFJ": {
@@ -5372,9 +5372,9 @@
       "orders": 5
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 1574.764534344903,
+      "qty": 5.0,
+      "orders": 5
      }
     },
     "TabiRela": {
@@ -5504,9 +5504,141 @@
       "orders": 0
      },
      "2026-12": {
+      "amount": 3719.6231850244167,
+      "qty": 2.0,
+      "orders": 2
+     }
+    },
+    "Vivo": {
+     "2024-01": {
       "amount": 0.0,
       "qty": 0.0,
       "orders": 0
+     },
+     "2024-02": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-03": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-04": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-05": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-06": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-07": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-01": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-02": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-03": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-04": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-05": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-06": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-07": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-01": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-02": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-03": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-04": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-05": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-06": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-07": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-08": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-09": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-10": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-11": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-12": {
+      "amount": 35235.06855375064,
+      "qty": 8.0,
+      "orders": 8
      }
     }
    },
@@ -5638,9 +5770,9 @@
       "orders": 7
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 21604.67,
+      "qty": 7.0,
+      "orders": 5
      }
     },
     "Credit Card": {
@@ -5770,9 +5902,9 @@
       "orders": 19
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 210190.6799999999,
+      "qty": 61.0,
+      "orders": 43
      }
     },
     "QR Code": {
@@ -5902,9 +6034,9 @@
       "orders": 9
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 95374.41999999998,
+      "qty": 21.0,
+      "orders": 16
      }
     }
    }
@@ -10596,9 +10728,9 @@
     "orders": 476
    },
    "2026-12": {
-    "amount": 117398.5046728972,
-    "qty": 39.0,
-    "orders": 38
+    "amount": 997351.981171022,
+    "qty": 238.0,
+    "orders": 208
    }
   },
   "Oleno": {
@@ -10728,9 +10860,9 @@
     "orders": 154
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 13711.33207443506,
+    "qty": 17.0,
+    "orders": 10
    }
   },
   "BFJ": {
@@ -10860,9 +10992,9 @@
     "orders": 61
    },
    "2026-12": {
-    "amount": 1308.411214953271,
-    "qty": 4.0,
-    "orders": 4
+    "amount": 7115.880903619162,
+    "qty": 18.0,
+    "orders": 17
    }
   },
   "TabiRela": {
@@ -10992,9 +11124,9 @@
     "orders": 7
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 3719.6231850244167,
+    "qty": 2.0,
+    "orders": 2
    }
   },
   "Others": {
@@ -11520,9 +11652,9 @@
     "orders": 6
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 35235.06855375064,
+    "qty": 8.0,
+    "orders": 8
    }
   }
  },
@@ -11654,9 +11786,9 @@
     "orders": 79
    },
    "2026-12": {
-    "amount": 11736.44859813084,
-    "qty": 3.0,
-    "orders": 3
+    "amount": 213402.17617149182,
+    "qty": 40.0,
+    "orders": 39
    }
   },
   "VFF V-Soul": {
@@ -11786,9 +11918,9 @@
     "orders": 163
    },
    "2026-12": {
-    "amount": 45616.44859813084,
-    "qty": 14.0,
-    "orders": 14
+    "amount": 279247.41074825707,
+    "qty": 65.0,
+    "orders": 62
    }
   },
   "Oleno Ultimate SHR Round": {
@@ -12050,9 +12182,9 @@
     "orders": 5
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 2188.789230769231,
+    "qty": 2.0,
+    "orders": 2
    }
   },
   "VFF Graspifier": {
@@ -12182,9 +12314,9 @@
     "orders": 5
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 27041.78484464662,
+    "qty": 6.0,
+    "orders": 6
    }
   },
   "VFF V-Trek": {
@@ -12314,9 +12446,9 @@
     "orders": 10
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 33025.24741402653,
+    "qty": 7.0,
+    "orders": 7
    }
   },
   "VFF Socks Mini Crew Summer": {
@@ -12446,9 +12578,9 @@
     "orders": 30
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 7175.206749764595,
+    "qty": 13.0,
+    "orders": 9
    }
   },
   "VFF Trailope": {
@@ -12578,9 +12710,9 @@
     "orders": 14
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 21457.937910447763,
+    "qty": 4.0,
+    "orders": 4
    }
   },
   "VFF Socks High Crew Summer": {
@@ -12710,9 +12842,9 @@
     "orders": 7
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 689.72,
+    "qty": 1.0,
+    "orders": 1
    }
   },
   "VFF V-Alpha": {
@@ -12842,9 +12974,9 @@
     "orders": 7
    },
    "2026-12": {
-    "amount": 3337.757009345794,
-    "qty": 1.0,
-    "orders": 1
+    "amount": 28128.40894976763,
+    "qty": 6.0,
+    "orders": 6
    }
   },
   "BFJ Socks": {
@@ -12974,9 +13106,9 @@
     "orders": 61
    },
    "2026-12": {
-    "amount": 1308.411214953271,
-    "qty": 4.0,
-    "orders": 4
+    "amount": 7115.880903619162,
+    "qty": 18.0,
+    "orders": 17
    }
   },
   "VFF KMD Evo": {
@@ -13106,9 +13238,9 @@
     "orders": 3
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 4037.38,
+    "qty": 1.0,
+    "orders": 1
    }
   },
   "VFF Spidrwalk": {
@@ -13238,9 +13370,9 @@
     "orders": 13
    },
    "2026-12": {
-    "amount": 3912.1495327102803,
-    "qty": 1.0,
-    "orders": 1
+    "amount": 36327.12426808632,
+    "qty": 7.0,
+    "orders": 7
    }
   },
   "VFF Breezandal": {
@@ -13370,9 +13502,9 @@
     "orders": 23
    },
    "2026-12": {
-    "amount": 30709.719626168226,
-    "qty": 8.0,
-    "orders": 8
+    "amount": 68185.44107123622,
+    "qty": 15.0,
+    "orders": 15
    }
   },
   "Oleno Hadashi Socks Openfinger": {
@@ -13634,9 +13766,9 @@
     "orders": 40
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 835.5358241758241,
+    "qty": 1.0,
+    "orders": 1
    }
   },
   "Oleno Ultimate SHR": {
@@ -13766,9 +13898,9 @@
     "orders": 13
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 2297.663163168101,
+    "qty": 3.0,
+    "orders": 3
    }
   },
   "Oleno Ultimate TNG": {
@@ -13898,9 +14030,9 @@
     "orders": 17
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 997.1965675057209,
+    "qty": 1.0,
+    "orders": 1
    }
   },
   "VFF Socks Crew Summer": {
@@ -14030,9 +14162,9 @@
     "orders": 15
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 5353.263970560254,
+    "qty": 9.0,
+    "orders": 3
    }
   },
   "VFF EL-X Knit": {
@@ -14294,9 +14426,9 @@
     "orders": 10
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 3488.858763924862,
+    "qty": 4.0,
+    "orders": 3
    }
   },
   "VFF Groundsplay": {
@@ -14426,9 +14558,9 @@
     "orders": 7
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 5233.64,
+    "qty": 1.0,
+    "orders": 1
    }
   },
   "VFF CVT-Hemp": {
@@ -14558,9 +14690,9 @@
     "orders": 5
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 6056.076436285441,
+    "qty": 2.0,
+    "orders": 2
    }
   },
   "VFF V-Train 2.0": {
@@ -14690,9 +14822,9 @@
     "orders": 35
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 63499.03596638656,
+    "qty": 12.0,
+    "orders": 12
    }
   },
   "Oleno Calf Protection": {
@@ -14954,9 +15086,9 @@
     "orders": 14
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 11962.61063033185,
+    "qty": 4.0,
+    "orders": 4
    }
   },
   "Vibram Furoshiki Eco F": {
@@ -15746,9 +15878,9 @@
     "orders": 22
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 681.31,
+    "qty": 1.0,
+    "orders": 1
    }
   },
   "VFF KSO": {
@@ -16538,9 +16670,9 @@
     "orders": 4
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 3719.6231850244167,
+    "qty": 2.0,
+    "orders": 2
    }
   },
   "CP Sports Chill Towel": {
@@ -19178,9 +19310,9 @@
     "orders": 24
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 1797.3879405034322,
+    "qty": 3.0,
+    "orders": 2
    }
   },
   "VFF Alitza Loop": {
@@ -34622,9 +34754,9 @@
     "orders": 5
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 826.4598151571165,
+    "qty": 1.0,
+    "orders": 1
    }
   },
   "Oleno Performance Wool Crew Middle Thickness": {
@@ -35018,9 +35150,9 @@
     "orders": 0
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 598.1307692307693,
+    "qty": 1.0,
+    "orders": 1
    }
   },
   "MRG TABIRELA": {
@@ -35942,9 +36074,9 @@
     "orders": 41
    },
    "2026-12": {
-    "amount": 7457.943925233644,
-    "qty": 2.0,
-    "orders": 2
+    "amount": 96700.88451080986,
+    "qty": 22.0,
+    "orders": 22
    }
   },
   "Spidwalk": {
@@ -37130,9 +37262,9 @@
     "orders": 18
    },
    "2026-12": {
-    "amount": 7824.2990654205605,
-    "qty": 2.0,
-    "orders": 2
+    "amount": 62366.38321116581,
+    "qty": 12.0,
+    "orders": 12
    }
   },
   "Vivo Ra IV": {
@@ -39242,9 +39374,9 @@
     "orders": 5
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 35235.06855375064,
+    "qty": 8.0,
+    "orders": 8
    }
   },
   "Vivo Sensus II": {
@@ -39787,9 +39919,9 @@
     "orders": 2
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 20658.510000000002,
+    "qty": 3.0,
+    "orders": 3
    }
   }
  },
@@ -39922,9 +40054,9 @@
      "orders": 79
     },
     "2026-12": {
-     "amount": 11736.44859813084,
-     "qty": 3.0,
-     "orders": 3
+     "amount": 213402.17617149182,
+     "qty": 40.0,
+     "orders": 39
     }
    },
    "VFF V-Soul": {
@@ -40054,9 +40186,9 @@
      "orders": 163
     },
     "2026-12": {
-     "amount": 45616.44859813084,
-     "qty": 14.0,
-     "orders": 14
+     "amount": 279247.41074825707,
+     "qty": 65.0,
+     "orders": 62
     }
    },
    "VFF Graspifier": {
@@ -40186,9 +40318,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 27041.78484464662,
+     "qty": 6.0,
+     "orders": 6
     }
    },
    "VFF V-Trek": {
@@ -40318,9 +40450,9 @@
      "orders": 10
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 33025.24741402653,
+     "qty": 7.0,
+     "orders": 7
     }
    },
    "VFF Socks Mini Crew Summer": {
@@ -40450,9 +40582,9 @@
      "orders": 30
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 7175.206749764595,
+     "qty": 13.0,
+     "orders": 9
     }
    },
    "VFF Trailope": {
@@ -40582,9 +40714,9 @@
      "orders": 14
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 21457.937910447763,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "VFF Socks High Crew Summer": {
@@ -40714,9 +40846,9 @@
      "orders": 7
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 689.72,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "VFF V-Alpha": {
@@ -40846,9 +40978,9 @@
      "orders": 7
     },
     "2026-12": {
-     "amount": 3337.757009345794,
-     "qty": 1.0,
-     "orders": 1
+     "amount": 28128.40894976763,
+     "qty": 6.0,
+     "orders": 6
     }
    },
    "VFF KMD Evo": {
@@ -40978,9 +41110,9 @@
      "orders": 3
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 4037.38,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "VFF Spidrwalk": {
@@ -41110,9 +41242,9 @@
      "orders": 13
     },
     "2026-12": {
-     "amount": 3912.1495327102803,
-     "qty": 1.0,
-     "orders": 1
+     "amount": 36327.12426808632,
+     "qty": 7.0,
+     "orders": 7
     }
    },
    "VFF Breezandal": {
@@ -41242,9 +41374,9 @@
      "orders": 23
     },
     "2026-12": {
-     "amount": 30709.719626168226,
-     "qty": 8.0,
-     "orders": 8
+     "amount": 68185.44107123622,
+     "qty": 15.0,
+     "orders": 15
     }
    },
    "VFF Socks Crew Summer": {
@@ -41374,9 +41506,9 @@
      "orders": 15
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 5353.263970560254,
+     "qty": 9.0,
+     "orders": 3
     }
    },
    "VFF EL-X Knit": {
@@ -41638,9 +41770,9 @@
      "orders": 7
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 5233.64,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "VFF CVT-Hemp": {
@@ -41770,9 +41902,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 6056.076436285441,
+     "qty": 2.0,
+     "orders": 2
     }
    },
    "VFF V-Train 2.0": {
@@ -41902,9 +42034,9 @@
      "orders": 35
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 63499.03596638656,
+     "qty": 12.0,
+     "orders": 12
     }
    },
    "VFF Scramkey": {
@@ -42034,9 +42166,9 @@
      "orders": 14
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 11962.61063033185,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "Vibram Furoshiki Eco F": {
@@ -45994,9 +46126,9 @@
      "orders": 41
     },
     "2026-12": {
-     "amount": 7457.943925233644,
-     "qty": 2.0,
-     "orders": 2
+     "amount": 96700.88451080986,
+     "qty": 22.0,
+     "orders": 22
     }
    },
    "VFF Groundsplay LS": {
@@ -46126,9 +46258,9 @@
      "orders": 18
     },
     "2026-12": {
-     "amount": 7824.2990654205605,
-     "qty": 2.0,
-     "orders": 2
+     "amount": 62366.38321116581,
+     "qty": 12.0,
+     "orders": 12
     }
    },
    "VFF Trailope WP": {
@@ -46143,9 +46275,9 @@
      "orders": 2
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 20658.510000000002,
+     "qty": 3.0,
+     "orders": 3
     }
    }
   },
@@ -46409,9 +46541,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 2188.789230769231,
+     "qty": 2.0,
+     "orders": 2
     }
    },
    "Oleno Hadashi Socks Openfinger": {
@@ -46673,9 +46805,9 @@
      "orders": 40
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 835.5358241758241,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Oleno Ultimate SHR": {
@@ -46805,9 +46937,9 @@
      "orders": 13
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 2297.663163168101,
+     "qty": 3.0,
+     "orders": 3
     }
    },
    "Oleno Ultimate TNG": {
@@ -46937,9 +47069,9 @@
      "orders": 17
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 997.1965675057209,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Oleno Ultimate ASO": {
@@ -47069,9 +47201,9 @@
      "orders": 10
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 3488.858763924862,
+     "qty": 4.0,
+     "orders": 3
     }
    },
    "Oleno Calf Protection": {
@@ -47465,9 +47597,9 @@
      "orders": 22
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 681.31,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Oleno Arm Sleeve UL With Thumb Hole": {
@@ -47993,9 +48125,9 @@
      "orders": 24
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 1797.3879405034322,
+     "qty": 3.0,
+     "orders": 2
     }
    },
    "Oleno Barefoot 5 Toes": {
@@ -48653,9 +48785,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 826.4598151571165,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Oleno Performance Wool Crew Middle Thickness": {
@@ -49049,9 +49181,9 @@
      "orders": 0
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 598.1307692307693,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Oleno Calf Supporten Bicolor": {
@@ -50239,9 +50371,9 @@
      "orders": 61
     },
     "2026-12": {
-     "amount": 1308.411214953271,
-     "qty": 4.0,
-     "orders": 4
+     "amount": 7115.880903619162,
+     "qty": 18.0,
+     "orders": 17
     }
    },
    "Oln Bfj 5T": {
@@ -50901,9 +51033,9 @@
      "orders": 4
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 3719.6231850244167,
+     "qty": 2.0,
+     "orders": 2
     }
    },
    "Marugo Tabi": {
@@ -65957,9 +66089,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 35235.06855375064,
+     "qty": 8.0,
+     "orders": 8
     }
    },
    "Vivo Sensus II": {
@@ -69262,9 +69394,9 @@
     "orders": 138
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 558934.7599999998,
+    "qty": 136.0,
+    "orders": 115
    }
   },
   "Lazada": {
@@ -69394,9 +69526,9 @@
     "orders": 5
    },
    "2026-12": {
-    "amount": 0.0,
-    "qty": 0.0,
-    "orders": 0
+    "amount": 39485.99,
+    "qty": 12.0,
+    "orders": 9
    }
   },
   "POS": {
@@ -70586,6 +70718,138 @@
     "qty": 0.0,
     "orders": 0
    }
+  },
+  "LINE": {
+   "2024-01": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2024-02": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2024-03": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2024-04": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2024-05": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2024-06": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2024-07": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2025-01": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2025-02": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2025-03": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2025-04": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2025-05": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2025-06": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2025-07": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-01": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-02": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-03": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-04": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-05": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-06": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-07": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-08": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-09": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-10": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-11": {
+    "amount": 0.0,
+    "qty": 0.0,
+    "orders": 0
+   },
+   "2026-12": {
+    "amount": 12836.449999999999,
+    "qty": 3.0,
+    "orders": 3
+   }
   }
  },
  "vff_shoes": {
@@ -70659,9 +70923,9 @@
    },
    {
     "month": "2026-12",
-    "amount": 114650.84112149532,
-    "qty": 32.0,
-    "orders": 32
+    "amount": 981386.1268992955,
+    "qty": 208.0,
+    "orders": 193
    }
   ],
   "monthly_prev": [
@@ -70886,9 +71150,9 @@
      "orders": 107
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 588164.6796656216,
+     "qty": 113.0,
+     "orders": 108
     }
    },
    "Event": {
@@ -71150,9 +71414,9 @@
      "orders": 27
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 278570.6061121774,
+     "qty": 63.0,
+     "orders": 53
     }
    },
    "BFT Consignment": {
@@ -72472,9 +72736,9 @@
      "orders": 79
     },
     "2026-12": {
-     "amount": 11736.44859813084,
-     "qty": 3.0,
-     "orders": 3
+     "amount": 213402.17617149182,
+     "qty": 40.0,
+     "orders": 39
     }
    },
    "VFF V-Soul": {
@@ -72604,9 +72868,9 @@
      "orders": 163
     },
     "2026-12": {
-     "amount": 45616.44859813084,
-     "qty": 14.0,
-     "orders": 14
+     "amount": 279247.41074825707,
+     "qty": 65.0,
+     "orders": 62
     }
    },
    "VFF Graspifier": {
@@ -72736,9 +73000,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 27041.78484464662,
+     "qty": 6.0,
+     "orders": 6
     }
    },
    "VFF V-Trek": {
@@ -72868,9 +73132,9 @@
      "orders": 10
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 33025.24741402653,
+     "qty": 7.0,
+     "orders": 7
     }
    },
    "VFF Trailope": {
@@ -73000,9 +73264,9 @@
      "orders": 14
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 21457.937910447763,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "VFF V-Alpha": {
@@ -73132,9 +73396,9 @@
      "orders": 7
     },
     "2026-12": {
-     "amount": 3337.757009345794,
-     "qty": 1.0,
-     "orders": 1
+     "amount": 28128.40894976763,
+     "qty": 6.0,
+     "orders": 6
     }
    },
    "VFF KMD Evo": {
@@ -73264,9 +73528,9 @@
      "orders": 3
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 4037.38,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "VFF Spidrwalk": {
@@ -73396,9 +73660,9 @@
      "orders": 13
     },
     "2026-12": {
-     "amount": 3912.1495327102803,
-     "qty": 1.0,
-     "orders": 1
+     "amount": 36327.12426808632,
+     "qty": 7.0,
+     "orders": 7
     }
    },
    "VFF Breezandal": {
@@ -73528,9 +73792,9 @@
      "orders": 23
     },
     "2026-12": {
-     "amount": 30709.719626168226,
-     "qty": 8.0,
-     "orders": 8
+     "amount": 68185.44107123622,
+     "qty": 15.0,
+     "orders": 15
     }
    },
    "VFF EL-X Knit": {
@@ -73792,9 +74056,9 @@
      "orders": 7
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 5233.64,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "VFF CVT-Hemp": {
@@ -73924,9 +74188,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 6056.076436285441,
+     "qty": 2.0,
+     "orders": 2
     }
    },
    "VFF V-Train 2.0": {
@@ -74056,9 +74320,9 @@
      "orders": 35
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 63499.03596638656,
+     "qty": 12.0,
+     "orders": 12
     }
    },
    "VFF Scramkey": {
@@ -74188,9 +74452,9 @@
      "orders": 14
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 11962.61063033185,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "Vibram Furoshiki Eco F": {
@@ -77224,9 +77488,9 @@
      "orders": 41
     },
     "2026-12": {
-     "amount": 7457.943925233644,
-     "qty": 2.0,
-     "orders": 2
+     "amount": 96700.88451080986,
+     "qty": 22.0,
+     "orders": 22
     }
    },
    "VFF Groundsplay LS": {
@@ -77356,9 +77620,9 @@
      "orders": 18
     },
     "2026-12": {
-     "amount": 7824.2990654205605,
-     "qty": 2.0,
-     "orders": 2
+     "amount": 62366.38321116581,
+     "qty": 12.0,
+     "orders": 12
     }
    },
    "VFF Trailope WP": {
@@ -77373,9 +77637,9 @@
      "orders": 2
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 20658.510000000002,
+     "qty": 3.0,
+     "orders": 3
     }
    }
   },
@@ -77507,9 +77771,9 @@
      "orders": 175
     },
     "2026-12": {
-     "amount": 50571.40186915888,
-     "qty": 13.0,
-     "orders": 13
+     "amount": 503530.1500168078,
+     "qty": 102.0,
+     "orders": 95
     }
    },
    "女性": {
@@ -77639,9 +77903,9 @@
      "orders": 247
     },
     "2026-12": {
-     "amount": 64079.43925233645,
-     "qty": 19.0,
-     "orders": 19
+     "amount": 465893.3662521546,
+     "qty": 102.0,
+     "orders": 96
     }
    },
    "ユニセックス": {
@@ -77771,9 +78035,9 @@
      "orders": 14
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 11962.61063033185,
+     "qty": 4.0,
+     "orders": 4
     }
    }
   },
@@ -78037,9 +78301,9 @@
      "orders": 98
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 538599.2449302452,
+     "qty": 103.0,
+     "orders": 98
     }
    },
    "Lazada": {
@@ -78169,9 +78433,9 @@
      "orders": 4
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 36728.98473537604,
+     "qty": 7.0,
+     "orders": 7
     }
    },
    "POS": {
@@ -79229,14 +79493,146 @@
      "qty": 0.0,
      "orders": 0
     }
+   },
+   "LINE": {
+    "2024-01": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2024-02": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2024-03": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2024-04": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2024-05": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2024-06": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2024-07": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2025-01": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2025-02": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2025-03": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2025-04": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2025-05": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2025-06": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2025-07": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-01": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-02": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-03": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-04": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-05": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-06": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-07": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-08": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-09": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-10": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-11": {
+     "amount": 0.0,
+     "qty": 0.0,
+     "orders": 0
+    },
+    "2026-12": {
+     "amount": 12836.449999999999,
+     "qty": 3.0,
+     "orders": 3
+    }
    }
   },
   "store_gender_monthly": {
    "Online": {
     "男性": {
-     "amount": 297304.0339171454,
-     "qty": 57.0,
-     "orders": 55
+     "amount": 637225.583582767,
+     "qty": 121.0,
+     "orders": 115
     },
     "ユニセックス": {
      "amount": 8400.94,
@@ -79244,9 +79640,9 @@
      "orders": 2
     },
     "女性": {
-     "amount": 564646.7326170799,
-     "qty": 115.0,
-     "orders": 113
+     "amount": 812889.8626170801,
+     "qty": 164.0,
+     "orders": 161
     }
    },
    "Event": {
@@ -79268,19 +79664,19 @@
    },
    "Paradise Park": {
     "男性": {
-     "amount": 36928.803575638514,
-     "qty": 7.0,
-     "orders": 6
+     "amount": 149966.0020576657,
+     "qty": 32.0,
+     "orders": 28
     },
     "女性": {
-     "amount": 207351.57878537496,
-     "qty": 43.0,
-     "orders": 39
+     "amount": 360922.37578519346,
+     "qty": 77.0,
+     "orders": 68
     },
     "ユニセックス": {
-     "amount": 12560.76,
-     "qty": 3.0,
-     "orders": 3
+     "amount": 24523.37063033185,
+     "qty": 7.0,
+     "orders": 7
     }
    },
    "BFT Consignment": {
@@ -82641,9 +83037,9 @@
      "orders": 9
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 31080.389845679016,
+     "qty": 6.0,
+     "orders": 6
     }
    },
    "Baby Blue": {
@@ -82773,9 +83169,9 @@
      "orders": 20
     },
     "2026-12": {
-     "amount": 9773.831775700934,
-     "qty": 3.0,
-     "orders": 3
+     "amount": 32226.17533063294,
+     "qty": 8.0,
+     "orders": 8
     }
    },
    "Total Ivory": {
@@ -82905,9 +83301,9 @@
      "orders": 16
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 38195.909999999996,
+     "qty": 7.0,
+     "orders": 7
     }
    },
    "Brown": {
@@ -83037,9 +83433,9 @@
      "orders": 4
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 9214.96,
+     "qty": 2.0,
+     "orders": 2
     }
    },
    "Purple": {
@@ -83169,9 +83565,9 @@
      "orders": 35
     },
     "2026-12": {
-     "amount": 16289.719626168224,
-     "qty": 5.0,
-     "orders": 5
+     "amount": 58440.219626168226,
+     "qty": 14.0,
+     "orders": 14
     }
    },
    "Ivory/Fuchsia": {
@@ -83301,9 +83697,9 @@
      "orders": 2
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 4308.141589648799,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Silver": {
@@ -83565,9 +83961,9 @@
      "orders": 6
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 18475.71,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "Black": {
@@ -83697,9 +84093,9 @@
      "orders": 88
     },
     "2026-12": {
-     "amount": 47300.373831775694,
-     "qty": 13.0,
-     "orders": 13
+     "amount": 264215.2947337006,
+     "qty": 60.0,
+     "orders": 57
     }
    },
    "Fuchsia": {
@@ -83829,9 +84225,9 @@
      "orders": 9
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 9364.49,
+     "qty": 2.0,
+     "orders": 2
     }
    },
    "Fig/A. Green": {
@@ -84093,9 +84489,9 @@
      "orders": 9
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 43755.728228882836,
+     "qty": 8.0,
+     "orders": 8
     }
    },
    "Deep Lake/Black": {
@@ -84225,9 +84621,9 @@
      "orders": 12
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 13757.00435709063,
+     "qty": 4.0,
+     "orders": 3
     }
    },
    "Black/Blue": {
@@ -84357,9 +84753,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 3912.1495327102803,
-     "qty": 1.0,
-     "orders": 1
+     "amount": 20678.51453271028,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "Lime Green": {
@@ -84489,9 +84885,9 @@
      "orders": 22
     },
     "2026-12": {
-     "amount": 6521.121495327103,
-     "qty": 2.0,
-     "orders": 2
+     "amount": 67475.38149532709,
+     "qty": 15.0,
+     "orders": 15
     }
    },
    "Ivory/Green": {
@@ -84621,9 +85017,9 @@
      "orders": 10
     },
     "2026-12": {
-     "amount": 3912.1495327102803,
-     "qty": 1.0,
-     "orders": 1
+     "amount": 19281.310977778274,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "Mustard/Black": {
@@ -84885,9 +85281,9 @@
      "orders": 2
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 13850.470485790229,
+     "qty": 3.0,
+     "orders": 3
     }
    },
    "Fig/Ivory/A.Green": {
@@ -85017,9 +85413,9 @@
      "orders": 5
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 5328.04,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Black/Fig": {
@@ -85149,9 +85545,9 @@
      "orders": 6
     },
     "2026-12": {
-     "amount": 3912.1495327102803,
-     "qty": 1.0,
-     "orders": 1
+     "amount": 31888.809532710286,
+     "qty": 6.0,
+     "orders": 6
     }
    },
    "Yellow/Blue/Red": {
@@ -85413,9 +85809,9 @@
      "orders": 1
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 3401.870988372093,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Fig/A Green": {
@@ -85545,9 +85941,9 @@
      "orders": 12
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 3401.87,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Khaki": {
@@ -86337,9 +86733,9 @@
      "orders": 0
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 5257.9393650793645,
+     "qty": 1.0,
+     "orders": 1
     }
    },
    "Beige": {
@@ -86997,9 +87393,9 @@
      "orders": 38
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 78048.5733804131,
+     "qty": 15.0,
+     "orders": 15
     }
    },
    "Gray Camo": {
@@ -90429,9 +90825,9 @@
      "orders": 33
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 94042.07981994264,
+     "qty": 18.0,
+     "orders": 16
     }
    },
    "Nude": {
@@ -90561,9 +90957,9 @@
      "orders": 33
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 17798.13,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "Dusty Pink": {
@@ -90693,9 +91089,9 @@
      "orders": 12
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 21796.276814975587,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "Ivory-Deep Lake": {
@@ -91089,9 +91485,9 @@
      "orders": 3
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 31277.21,
+     "qty": 5.0,
+     "orders": 5
     }
    },
    "Ivory/Deep Lake": {
@@ -91221,9 +91617,9 @@
      "orders": 7
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 21796.280000000002,
+     "qty": 4.0,
+     "orders": 4
     }
    },
    "BK/BK": {
@@ -92940,9 +93336,9 @@
       "orders": 33
      },
      "2026-12": {
-      "amount": 11880.373831775702,
-      "qty": 3.0,
-      "orders": 3
+      "amount": 102020.56845602108,
+      "qty": 21.0,
+      "orders": 20
      }
     },
     "41": {
@@ -93072,9 +93468,9 @@
       "orders": 23
      },
      "2026-12": {
-      "amount": 7968.22429906542,
-      "qty": 2.0,
-      "orders": 2
+      "amount": 48763.561713091956,
+      "qty": 10.0,
+      "orders": 10
      }
     },
     "46": {
@@ -93204,9 +93600,9 @@
       "orders": 15
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 44066.91981994265,
+      "qty": 8.0,
+      "orders": 7
      }
     },
     "44": {
@@ -93336,9 +93732,9 @@
       "orders": 34
      },
      "2026-12": {
-      "amount": 7824.2990654205605,
-      "qty": 2.0,
-      "orders": 2
+      "amount": 91674.4212709237,
+      "qty": 19.0,
+      "orders": 19
      }
     },
     "45": {
@@ -93468,9 +93864,9 @@
       "orders": 21
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 55310.294011627906,
+      "qty": 11.0,
+      "orders": 11
      }
     },
     "42": {
@@ -93600,9 +93996,9 @@
       "orders": 29
      },
      "2026-12": {
-      "amount": 22898.504672897194,
-      "qty": 6.0,
-      "orders": 6
+      "amount": 110525.61198907366,
+      "qty": 23.0,
+      "orders": 22
      }
     },
     "38": {
@@ -93864,9 +94260,9 @@
       "orders": 12
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 25491.592756126774,
+      "qty": 5.0,
+      "orders": 5
      }
     },
     "39": {
@@ -93996,9 +94392,9 @@
       "orders": 5
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 15583.730000000001,
+      "qty": 3.0,
+      "orders": 3
      }
     },
     "47": {
@@ -94128,9 +94524,9 @@
       "orders": 5
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 4859.81,
+      "qty": 1.0,
+      "orders": 1
      }
     },
     "48": {
@@ -94260,9 +94656,9 @@
       "orders": 1
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 5233.64,
+      "qty": 1.0,
+      "orders": 1
      }
     },
     "35": {
@@ -94790,9 +95186,9 @@
       "orders": 65
      },
      "2026-12": {
-      "amount": 26722.990654205605,
-      "qty": 8.0,
-      "orders": 8
+      "amount": 121965.72583904848,
+      "qty": 28.0,
+      "orders": 26
      }
     },
     "37": {
@@ -94922,9 +95318,9 @@
       "orders": 32
      },
      "2026-12": {
-      "amount": 6515.887850467289,
-      "qty": 2.0,
-      "orders": 2
+      "amount": 75310.32785046729,
+      "qty": 16.0,
+      "orders": 16
      }
     },
     "36": {
@@ -95054,9 +95450,9 @@
       "orders": 21
      },
      "2026-12": {
-      "amount": 3912.1495327102803,
-      "qty": 1.0,
-      "orders": 1
+      "amount": 32357.95953271028,
+      "qty": 7.0,
+      "orders": 7
      }
     },
     "39": {
@@ -95186,9 +95582,9 @@
       "orders": 53
      },
      "2026-12": {
-      "amount": 20412.52336448598,
-      "qty": 6.0,
-      "orders": 6
+      "amount": 92791.98517946155,
+      "qty": 21.0,
+      "orders": 20
      }
     },
     "41": {
@@ -95318,9 +95714,9 @@
       "orders": 21
      },
      "2026-12": {
-      "amount": 3257.9439252336447,
-      "qty": 1.0,
-      "orders": 1
+      "amount": 62862.66392523365,
+      "qty": 13.0,
+      "orders": 13
      }
     },
     "43": {
@@ -95582,9 +95978,9 @@
       "orders": 51
      },
      "2026-12": {
-      "amount": 3257.9439252336447,
-      "qty": 1.0,
-      "orders": 1
+      "amount": 61889.733925233646,
+      "qty": 13.0,
+      "orders": 13
      }
     },
     "42": {
@@ -95714,9 +96110,9 @@
       "orders": 5
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 18714.97,
+      "qty": 4.0,
+      "orders": 4
      }
     },
     "35": {
@@ -96772,9 +97168,9 @@
       "orders": 1
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 5981.308044358388,
+      "qty": 2.0,
+      "orders": 2
      }
     },
     "37": {
@@ -97300,9 +97696,9 @@
       "orders": 1
      },
      "2026-12": {
-      "amount": 0.0,
-      "qty": 0.0,
-      "orders": 0
+      "amount": 2990.6525859734634,
+      "qty": 1.0,
+      "orders": 1
      }
     },
     "46": {
@@ -97435,6 +97831,138 @@
       "amount": 0.0,
       "qty": 0.0,
       "orders": 0
+     }
+    },
+    "48": {
+     "2024-01": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-02": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-03": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-04": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-05": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-06": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2024-07": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-01": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-02": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-03": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-04": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-05": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-06": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2025-07": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-01": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-02": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-03": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-04": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-05": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-06": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-07": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-08": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-09": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-10": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-11": {
+      "amount": 0.0,
+      "qty": 0.0,
+      "orders": 0
+     },
+     "2026-12": {
+      "amount": 2990.65,
+      "qty": 1.0,
+      "orders": 1
      }
     }
    }
@@ -97570,9 +98098,9 @@
      "orders": 7
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 21604.67,
+     "qty": 7.0,
+     "orders": 5
     }
    },
    "Credit Card": {
@@ -97702,9 +98230,9 @@
      "orders": 19
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 210190.6799999999,
+     "qty": 61.0,
+     "orders": 43
     }
    },
    "QR Code": {
@@ -97834,9 +98362,9 @@
      "orders": 9
     },
     "2026-12": {
-     "amount": 0.0,
-     "qty": 0.0,
-     "orders": 0
+     "amount": 95374.41999999998,
+     "qty": 21.0,
+     "orders": 16
     }
    }
   }
@@ -101080,7 +101608,29 @@
    "2026-11-05": 6206.160000000001,
    "2026-11-04": 9514.580000000002,
    "2026-11-03": 1570.09,
-   "2026-11-01": 18897.21
+   "2026-11-01": 18897.21,
+   "2026-12-27": 4654.21,
+   "2026-12-21": 4710.28,
+   "2026-12-20": 38267.28999999999,
+   "2026-12-13": 14772.9,
+   "2026-12-12": 4710.28,
+   "2026-12-08": 18728.98,
+   "2026-12-26": 5421.120000000001,
+   "2026-12-25": 7234.21,
+   "2026-12-24": 4654.21,
+   "2026-12-23": 12577.39,
+   "2026-12-22": 5711.209999999999,
+   "2026-12-19": 34469.170000000006,
+   "2026-12-18": 9401.869999999999,
+   "2026-12-17": 45061.68,
+   "2026-12-16": 58960.75000000001,
+   "2026-12-15": 14729.54,
+   "2026-12-14": 9513.08,
+   "2026-12-10": 4654.21,
+   "2026-12-09": 4654.21,
+   "2026-12-03": 5527.1,
+   "2026-12-02": 13682.25,
+   "2026-12-01": 5073.83
   }
  },
  "bft_partners": {
